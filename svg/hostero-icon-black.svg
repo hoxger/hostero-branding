@@ -25,12 +25,12 @@
 			<stop offset="1" stop-color="#000000"/>
 		</linearGradient>
 		<linearGradient id="g7" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(6.21,0,0,13.722,47.431,93.495)">
-			<stop offset="0" stop-color="#ffffff"/>
-			<stop offset="1" stop-color="#ffffff"/>
+			<stop offset="0" stop-color="#000000"/>
+			<stop offset="1" stop-color="#000000"/>
 		</linearGradient>
 		<linearGradient id="g8" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(6.23,0,0,13.647,31.741,141.395)">
-			<stop offset="0" stop-color="#ffffff"/>
-			<stop offset="1" stop-color="#ffffff"/>
+			<stop offset="0" stop-color="#000000"/>
+			<stop offset="1" stop-color="#000000"/>
 		</linearGradient>
 	</defs>
 	<style>
@@ -60,9 +60,9 @@
 		<path id="&lt;Path&gt; copy 2" class="s5" d="m172.1 52.4l-20 12.3-63.9-39.7-64.1 39.9-20-12.3 84.2-52.3z"/>
 		<path id="&lt;Path&gt; copy 3" class="s6" d="m84.3 111.1v76.6l-23.2-14v-24.6l-37.1-22.4v24.7l-23.5-14.2v-77.4l23.5 14.4v25.1l37.1 22.4v-24.8z"/>
 		<path id="&lt;Compound Path&gt; copy" fill-rule="evenodd" class="s7" d="m176 59.4v77.8l-83.7 50.5v-77zm-23.5 41.9l-36.8 22.5v22.3l36.8-22.2z"/>
-		<path id="&lt;Path&gt; copy 4" class="s0" d="m31.7 84l12.7 7.7v10l-12.7-7.7z"/>
+		<path id="&lt;Path&gt; copy 4" class="s5" d="m31.7 84l12.7 7.7v10l-12.7-7.7z"/>
 		<path id="&lt;Path&gt; copy 5" class="s8" d="m53.6 97.2v10l-6.2-3.7v-10z"/>
 		<path id="&lt;Path&gt; copy 6" class="s9" d="m31.7 141.4l6.3 3.8v10l-6.3-3.8z"/>
-		<path id="&lt;Path&gt; copy 7" class="s0" d="m53.6 154.6v10l-12.6-7.6v-10z"/>
+		<path id="&lt;Path&gt; copy 7" class="s5" d="m53.6 154.6v10l-12.6-7.6v-10z"/>
 	</g>
 </svg>
