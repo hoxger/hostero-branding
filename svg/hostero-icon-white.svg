@@ -1,0 +1,67 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 188 188" width="188" height="188">
+	<defs>
+		<linearGradient id="g1" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(83.75,0,0,127.824,.501,59.825)">
+			<stop offset="0" stop-color="#ffffff"/>
+			<stop offset="1" stop-color="#ffffff"/>
+		</linearGradient>
+		<linearGradient id="g2" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(83.75,0,0,128.377,92.251,59.415)">
+			<stop offset="0" stop-color="#ffffff"/>
+			<stop offset="1" stop-color="#ffffff"/>
+		</linearGradient>
+		<linearGradient id="g3" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(6.21,0,0,13.722,47.431,93.495)">
+			<stop offset="0" stop-color="#ffffff"/>
+			<stop offset="1" stop-color="#ffffff"/>
+		</linearGradient>
+		<linearGradient id="g4" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(6.23,0,0,13.647,31.741,141.395)">
+			<stop offset="0" stop-color="#ffffff"/>
+			<stop offset="1" stop-color="#ffffff"/>
+		</linearGradient>
+		<linearGradient id="g5" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(83.75,0,0,127.824,.501,59.825)">
+			<stop offset="0" stop-color="#ffffff"/>
+			<stop offset="1" stop-color="#ffffff"/>
+		</linearGradient>
+		<linearGradient id="g6" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(83.75,0,0,128.377,92.251,59.415)">
+			<stop offset="0" stop-color="#ffffff"/>
+			<stop offset="1" stop-color="#ffffff"/>
+		</linearGradient>
+		<linearGradient id="g7" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(6.21,0,0,13.722,47.431,93.495)">
+			<stop offset="0" stop-color="#ffffff"/>
+			<stop offset="1" stop-color="#ffffff"/>
+		</linearGradient>
+		<linearGradient id="g8" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(6.23,0,0,13.647,31.741,141.395)">
+			<stop offset="0" stop-color="#ffffff"/>
+			<stop offset="1" stop-color="#ffffff"/>
+		</linearGradient>
+	</defs>
+	<style>
+		.s0 { fill: #ffffff } 
+		.s1 { fill: url(#g1) } 
+		.s2 { fill: url(#g2) } 
+		.s3 { fill: url(#g3) } 
+		.s4 { fill: url(#g4) } 
+		.s5 { fill: url(#g5) } 
+		.s6 { fill: url(#g6) } 
+		.s7 { fill: url(#g7) } 
+		.s8 { fill: url(#g8) } 
+	</style>
+	<g id="&lt;Group&gt;">
+		<path id="&lt;Path&gt;" class="s0" d="m88.2 34.4l56.3 35-56.6 34.6-56.2-34.4z"/>
+		<path id="&lt;Path&gt;" class="s0" d="m172.1 52.4l-20 12.3-63.9-39.7-64.1 39.9-20-12.3 84.2-52.3z"/>
+		<path id="&lt;Path&gt;" class="s1" d="m84.3 111.1v76.6l-23.2-14v-24.6l-37.1-22.4v24.7l-23.5-14.2v-77.4l23.5 14.4v25.1l37.1 22.4v-24.8z"/>
+		<path id="&lt;Compound Path&gt;" fill-rule="evenodd" class="s2" d="m176 59.4v77.8l-83.7 50.5v-77zm-23.5 41.9l-36.8 22.5v22.3l36.8-22.2z"/>
+		<g id="&lt;Group&gt;">
+			<path id="&lt;Path&gt;" class="s0" d="m31.7 84l12.7 7.7v10l-12.7-7.7z"/>
+			<path id="&lt;Path&gt;" class="s3" d="m53.6 97.2v10l-6.2-3.7v-10z"/>
+		</g>
+		<path id="&lt;Path&gt;" class="s4" d="m31.7 141.4l6.3 3.8v10l-6.3-3.8z"/>
+		<path id="&lt;Path&gt;" class="s0" d="m53.6 154.6v10l-12.6-7.6v-10z"/>
+		<path id="&lt;Path&gt; copy" class="s0" d="m88.2 34.4l56.3 35-56.6 34.6-56.2-34.4z"/>
+		<path id="&lt;Path&gt; copy 2" class="s0" d="m172.1 52.4l-20 12.3-63.9-39.7-64.1 39.9-20-12.3 84.2-52.3z"/>
+		<path id="&lt;Path&gt; copy 3" class="s5" d="m84.3 111.1v76.6l-23.2-14v-24.6l-37.1-22.4v24.7l-23.5-14.2v-77.4l23.5 14.4v25.1l37.1 22.4v-24.8z"/>
+		<path id="&lt;Compound Path&gt; copy" fill-rule="evenodd" class="s6" d="m176 59.4v77.8l-83.7 50.5v-77zm-23.5 41.9l-36.8 22.5v22.3l36.8-22.2z"/>
+		<path id="&lt;Path&gt; copy 4" class="s0" d="m31.7 84l12.7 7.7v10l-12.7-7.7z"/>
+		<path id="&lt;Path&gt; copy 5" class="s7" d="m53.6 97.2v10l-6.2-3.7v-10z"/>
+		<path id="&lt;Path&gt; copy 6" class="s8" d="m31.7 141.4l6.3 3.8v10l-6.3-3.8z"/>
+		<path id="&lt;Path&gt; copy 7" class="s0" d="m53.6 154.6v10l-12.6-7.6v-10z"/>
+	</g>
+</svg>
