@@ -73,4 +73,4 @@ These are the colours used in the SVG files. They are not a product colour palet
 
 ## Files and use
 
-All files are in [`svg/`](svg/). The Hostero brand and these assets are proprietary. Use them only for Hostero work.
+All logo files are in [`svg/`](svg/). The folder [`review/`](review/) is something else: pictures for automatic code reviews. The Hostero brand and these assets are proprietary. Use them only for Hostero work.
